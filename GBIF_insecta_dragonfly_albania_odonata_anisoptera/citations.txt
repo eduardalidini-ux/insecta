@@ -1,0 +1,9 @@
+When using this dataset please use the following citation and pay attention to the rights documented in rights.txt:
+Observation.org (2026). Observation.org, Nature data from around the World. Occurrence dataset https://doi.org/10.15468/5nilie accessed via GBIF.org on 2026-03-21.
+The International Barcode of Life Consortium (2026). International Barcode of Life project (iBOL). Occurrence dataset https://doi.org/10.15468/inygc6 accessed via GBIF.org on 2026-03-21.
+Hartong C, Willemse L, Creuwels J (2026). Naturalis Biodiversity Center (NL) - Odonata. Naturalis Biodiversity Center. Occurrence dataset https://doi.org/10.15468/aw4q6q accessed via GBIF.org on 2026-03-21.
+Mendoza-Penagos C C, Pérez-Gutiérrez L A, Muzón J, plazi (2024). A revision of Lestidae Calvert, 1901 (Odonata: Zygoptera) from Colombia, with the first record of Lestes dichrostigma Calvert, 1909. Plazi.org taxonomic treatments database. Checklist dataset https://doi.org/10.15468/xe6xfs accessed via GBIF.org on 2026-03-21.
+naturgucker.de. NABU|naturgucker. Occurrence dataset https://doi.org/10.15468/uc1apo accessed via GBIF.org on 2026-03-21.
+European Bioinformatics Institute (EMBL-EBI), GBIF Helpdesk (2025). INSDC Sequences. Version 1.168. European Nucleotide Archive (EMBL-EBI). Occurrence dataset https://doi.org/10.15468/sbmztx accessed via GBIF.org on 2026-03-21.
+iNaturalist contributors, iNaturalist (2026). iNaturalist Research-grade Observations. iNaturalist.org. Occurrence dataset https://doi.org/10.15468/ab3s5x accessed via GBIF.org on 2026-03-21.
+izeltlabuak.hu observers, izeltlabuak.hu (2026). izeltlabuak.hu observations validated to species level. izeltlabuak.hu. Occurrence dataset https://doi.org/10.15468/rsmdu9 accessed via GBIF.org on 2026-03-21.
